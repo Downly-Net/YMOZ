@@ -1,7 +1,7 @@
 url: https://$IMAPSERVER
 status: up
 code: 200
-responseTime: 1119
-lastUpdated: 2026-12-05T04:01:21.208Z
+responseTime: 764
+lastUpdated: 2026-12-06T03:40:01.436Z
 startTime: 2023-02-05T23:04:01.000Z
 generator: Upptime <https://github.com/upptime/upptime>
