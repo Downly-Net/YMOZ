@@ -1,7 +1,7 @@
 url: https://$IMAPSERVER/SOGo/dav/
 status: down
 code: 412
-responseTime: 569
-lastUpdated: 2026-12-08T07:59:55.185Z
+responseTime: 513
+lastUpdated: 2026-12-09T07:25:50.314Z
 startTime: 2023-02-05T23:09:49.000Z
 generator: Upptime <https://github.com/upptime/upptime>
